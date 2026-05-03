@@ -40,6 +40,16 @@ def order_coffee():
         float(input("nickels: ")) * 0.05 +
         float(input("pennies: ")) * 0.01
         )
+    cost = MENU[coffee_type]["cost"]
+    if payment < cost:
+        print("Sorry, that's not enough money. Money refunded.")
+        return
+    if payment > 0:
+        change = round(payment - cost, 2)
+        print(f"Here is ${change} in change.")
+        
+
+
     if coffee_type == "off":
         print("Turning off the machine. Goodbye!")
         return
