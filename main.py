@@ -53,8 +53,8 @@ def order_coffee():
         cost = MENU[coffee_type]["cost"]
 
         for item in ingredients:
-            remaining_resouces = resources[item] - ingredients[item]
-            if remaining_resouces < 0:
+            remaining_resources = resources[item] - ingredients[item]
+            if remaining_resources < 0:
                 print(f"Sorry, there is not enough {item}.")
                 return
 
